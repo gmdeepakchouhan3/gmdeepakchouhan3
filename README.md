@@ -17,7 +17,7 @@
 
 ## 🚀 About Me
 
-Highly skilled and certified **Salesforce Application** Architect with more than 9+ years of experience in designing, developing, and supporting enterprise-level solutions on the Salesforce platform. I specialize in translating complex business needs and converting them into scalable and efficient Salesforce solutions that deliver real business value.
+Highly skilled and certified **Salesforce Application** Architect with more than 10+ years of experience in designing, developing, and supporting enterprise-level solutions on the Salesforce platform. I specialize in translating complex business needs and converting them into scalable and efficient Salesforce solutions that deliver real business value.
 
 **Current Role:** Assistant Consultant at **Tata Consultancy Services**  
 **Location:** Indore, Madhya Pradesh, India  
@@ -35,14 +35,15 @@ Highly skilled and certified **Salesforce Application** Architect with more than
 
 ---
 
-## 🏆 **9x Salesforce Certifications**
+## 🏆 **11x Salesforce Certifications** **Claude Certifications**
 
-| **Architecture Certifications** | **Developer Certifications** | **Specialist Certifications** |
+| **Architecture Certifications** | **Developer Certifications** | **Salesforce AI Certifications** | **Claude AI Certifications** |
 |:---:|:---:|:---:|
-| ⭐ Application Architect | 🔧 Platform Developer II | 🤖 AI Associate |
-| ⭐ Data Architect | 🔧 Platform Developer I | 🤖 Agentforce Specialist |
-| ⭐ Sharing & Visibility Architect | 🔧 App Builder | — |
-| ⭐ Data Cloud Consultant | — | — |
+| ⭐ Application Architect | 🔧 OmniStudio Developer | 🤖 AI Associate | Claude Certified Associate - Foundations
+| ⭐ Integration Architect | 🔧 Platform Developer II | 🤖 Agentforce Specialist | - |
+| ⭐ Data Architect | 🔧 Platform Developer I | - | - |
+| ⭐ Sharing & Visibility Architect | 🔧 App Builder | — | - |
+| ⭐ Data Cloud Consultant | — | — | - |
 
 ---
 
