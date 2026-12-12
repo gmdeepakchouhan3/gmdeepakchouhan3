@@ -7,7 +7,7 @@
     <img src="https://a.sfdcstatic.com/shared/images/c360-nav/salesforce-with-type-logo.svg" alt="salesforce" width="75" height="50" />
 </a>
 
-### 9x Certified Salesforce Application Architect | Sr. Salesforce Developer 
+### 11x Certified Salesforce Application Architect | Salesforce Developer 
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/salesforcelightning/)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gmdeepakchouhan3)
@@ -35,15 +35,14 @@ Highly skilled and certified **Salesforce Application** Architect with more than
 
 ---
 
-## 🏆 **11x Salesforce Certifications** **Claude Certifications**
+## 🏆 **11x Salesforce Certified** | **Claude Certified**
 
 | **Architecture Certifications** | **Developer Certifications** | **Salesforce AI Certifications** | **Claude AI Certifications** |
-|:---:|:---:|:---:|
+|:---:|:---:|:---:|:---:|
 | ⭐ Application Architect | 🔧 OmniStudio Developer | 🤖 AI Associate | Claude Certified Associate - Foundations
-| ⭐ Integration Architect | 🔧 Platform Developer II | 🤖 Agentforce Specialist | - |
-| ⭐ Data Architect | 🔧 Platform Developer I | - | - |
-| ⭐ Sharing & Visibility Architect | 🔧 App Builder | — | - |
-| ⭐ Data Cloud Consultant | — | — | - |
+| ⭐ Integration Architect | 🔧 Platform Developer II | 🤖 Agentforce Specialist | — |
+| ⭐ Sharing & Visibility Architect | 🔧 App Builder | — | — |
+| ⭐ Data Cloud Consultant | — | — | — |
 
 ---
 
