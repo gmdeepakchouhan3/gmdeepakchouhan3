@@ -84,6 +84,7 @@ Highly skilled and certified **Salesforce Application** Architect with more than
 
 | Degree | Institution | Year |
 |:---|:---|:---:|
+| **Master of Science in Computer Science (MS)** | Accredited EQF7 Degree at Wolf | 2025 - 2027 |
 | **Master of Computer Applications (MCA)** | University Institute of Technology, RGPV | 2011 - 2016 |
 | **Post Graduate Diploma in Computer Application** | Devi Ahilya Vishwavidyalaya | 2008 - 2009 |
 | **Bachelor of Commerce** | Barkatullah University | 2005 - 2008 |
